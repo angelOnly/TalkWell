@@ -1,0 +1,13 @@
+include:
+  - https://ifengdev.com/ifeng/cnb/pipeline-cnfig/-/blob/master/build-image-deploy-tke-with-workload-env-name.yml
+
+# 换成推送后自动发布测试环境的 Git 分支。
+main:
+  push:
+    demo-agent-test: !reference [.deploy-tke]
+
+$:
+  tag_deploy.demo-agent:
+    demo-agent: !reference [.deploy-tke]
+  tag_deploy.demo-agent-test:
+    demo-agent-test: !reference [.deploy-tke]

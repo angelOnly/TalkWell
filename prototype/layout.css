@@ -1,0 +1,71 @@
+:root {color-scheme:light dark}
+body {margin:0;background:light-dark(#f2eedf,#211e19);background-image:radial-gradient(light-dark(#d4cbb7,#3c382e) .8px,transparent .8px);background-size:14px 14px}
+.symbols {width:0;height:0;position:absolute;overflow:hidden}
+.ico {width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+#talkwell-experience {padding:12px;--tw-display:"YouYuan","STYuanti","PingFang SC","Microsoft YaHei",sans-serif}
+#talkwell-experience .tw-shell {height:min(820px,calc(100dvh - 24px));width:min(100%,460px)}
+#talkwell-experience button,#talkwell-experience summary {cursor:pointer}
+#talkwell-experience button:disabled {cursor:default;opacity:.47}
+#talkwell-experience .tw-sync {border:0;color:var(--tw-rose-ink);min-height:36px}
+#talkwell-experience .tw-hero h2,#talkwell-experience h1 {font-weight:650}
+#talkwell-experience .tw-field select {width:100%}
+#talkwell-experience .tw-button,.tw-back {appearance:none}
+#talkwell-experience .tw-small {line-height:1.45}
+#talkwell-experience .tw-zone {display:grid;gap:7px}
+#talkwell-experience .tw-main.is-chat {padding:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto;align-content:stretch;gap:0;overflow:hidden;scrollbar-gutter:auto}
+#talkwell-experience .chat-bar {display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center;padding:7px 11px;border-bottom:1px solid var(--tw-line);background:var(--tw-surface)}
+#talkwell-experience .chat-bar h1 {font:650 16px/1.35 "PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+#talkwell-experience .chat-sub {color:var(--tw-accent);font-size:12px}
+#talkwell-experience .icon-btn {display:grid;place-items:center;width:36px;min-height:44px;border:0;background:transparent;padding:0;color:var(--tw-accent)}
+#talkwell-experience .chat-log {overflow-y:auto;min-height:0;display:flex;flex-direction:column;gap:12px;padding:12px 14px;overscroll-behavior:contain;scrollbar-width:thin}
+#talkwell-experience .chat-context {background:var(--tw-soft);border:1px solid var(--tw-garden-edge);border-radius:15px;padding:8px 11px;color:var(--tw-text)}
+#talkwell-experience .chat-context summary {min-height:37px;display:flex;align-items:center;gap:7px;font-size:14px;font-weight:650;list-style:none}
+#talkwell-experience .chat-context summary::after {content:"⌄";margin-left:auto;color:var(--tw-accent)}
+#talkwell-experience .chat-context[open] {display:grid;gap:6px}
+#talkwell-experience .chat-context p {margin:5px 0;font-size:14px}
+#talkwell-experience .message {display:grid;gap:3px;align-self:flex-start;max-width:90%;min-width:0}
+#talkwell-experience .message.mine {align-self:flex-end}
+#talkwell-experience .who {font-size:12px;color:var(--tw-muted)}
+#talkwell-experience .mine .who {text-align:right}
+#talkwell-experience .bubble {margin:0;padding:10px 13px;border:1px solid var(--tw-line);border-radius:3px 17px 17px 17px;background:var(--tw-surface);white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6}
+#talkwell-experience .mine .bubble {background:var(--tw-soft);border-color:var(--tw-garden-edge);border-radius:17px 3px 17px 17px}
+#talkwell-experience .composer {display:grid;gap:4px;border-top:1px solid var(--tw-line);background:var(--tw-surface);padding:4px 12px 9px}
+#talkwell-experience .compose-row {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:8px}
+#talkwell-experience .compose-row textarea {height:48px;min-height:46px;resize:none}
+#talkwell-experience .compose-row .tw-button {min-height:46px}
+#talkwell-experience .chat-bar .tw-button,#talkwell-experience .composer .tw-quiet {font-size:13px}
+#talkwell-experience .composer .tw-quiet {justify-self:start;padding:4px 0}
+#talkwell-experience .coach-card {background:var(--tw-warm);border:1px solid var(--tw-line);border-radius:14px;padding:10px 12px;display:grid;gap:5px}
+#talkwell-experience .notice {color:var(--tw-rose-ink);background:var(--tw-rose);padding:8px 11px;border-radius:12px;overflow-wrap:anywhere}
+#talkwell-experience .chat-record {display:flex;flex-direction:column;gap:8px;padding-block:7px}
+#talkwell-experience .chat-record .bubble {font-size:14px}
+#talkwell-experience .tw-details > div {display:grid;gap:8px}
+#talkwell-experience .tw-details .chat-record {display:flex}
+#talkwell-experience .tw-method-list .tw-row {min-height:65px}
+#talkwell-experience .tw-empty {min-height:240px}
+#talkwell-experience .tw-main:has(.tw-empty) {grid-template-rows:auto}
+#talkwell-experience .tw-quote {overflow-wrap:anywhere}
+#talkwell-experience .library-controls {display:grid;gap:9px}
+#talkwell-experience .library-scopes {display:flex;gap:2px;padding:3px;background:var(--tw-soft);border-radius:16px}
+#talkwell-experience .scope-button {flex:1;min-width:0;min-height:44px;border:0;border-radius:13px;background:transparent;color:var(--tw-muted);font-size:14px}
+#talkwell-experience .scope-button[aria-pressed="true"] {background:var(--tw-surface);color:var(--tw-accent);font-weight:bold;box-shadow:0 1px 3px var(--tw-shadow)}
+#talkwell-experience .library-filters {display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.25fr);gap:8px}
+#talkwell-experience .library-results {display:grid;gap:8px}
+#talkwell-experience .scene-shelf {min-width:0;border:1px solid var(--tw-line);border-radius:15px;background:var(--tw-surface);padding:0 12px}
+#talkwell-experience .scene-shelf summary {display:flex;align-items:center;gap:7px;min-height:49px;font-weight:650;list-style:none}
+#talkwell-experience .scene-shelf summary::-webkit-details-marker {display:none}
+#talkwell-experience .shelf-count {margin-inline-start:auto;color:var(--tw-muted);font-size:13px;font-weight:400;white-space:nowrap}
+#talkwell-experience .scene-shelf summary::after {content:"";width:7px;height:7px;border:solid var(--tw-accent);border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:0 4px 4px}
+#talkwell-experience .scene-shelf[open] summary::after {transform:rotate(225deg);margin-block:4px 0}
+#talkwell-experience .scene-shelf .tw-rows {border:0;border-top:1px solid var(--tw-line);border-radius:0;padding:0}
+#talkwell-experience .tw-details,#talkwell-experience .tw-row,#talkwell-experience .tw-hero-copy {overflow-wrap:anywhere}
+#talkwell-experience .visually-hidden {position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:470px) {
+  #talkwell-experience {padding:0}
+  #talkwell-experience .tw-shell {width:100%;height:100dvh;border:0;border-radius:0;box-shadow:none;grid-template-rows:52px minmax(0,1fr) calc(55px + env(safe-area-inset-bottom))}
+  #talkwell-experience .tw-dock {padding:2px 9px calc(3px + env(safe-area-inset-bottom))}
+}
+@media(max-height:500px) {
+  #talkwell-experience .tw-shell:has(.is-chat) {grid-template-rows:0 minmax(0,1fr) 0}
+  #talkwell-experience .tw-shell:has(.is-chat) :is(.tw-header,.tw-dock) {overflow:hidden;visibility:hidden;padding:0}
+}

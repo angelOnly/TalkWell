@@ -1,0 +1,9 @@
+WORKLOAD_TYPE: Deployment
+# 测试和正式环境各用自己的集群，两个集群里的工作负载可以同名。
+NAME: demo-agent
+CONTAINER: demo-agent
+IMAGE_DOMAIN: ifeng.tencentcloudcr.com
+IMAGE: ifeng.tencentcloudcr.com/suanfa/demo-agent
+NS: default
+K8S_CONFIG_KEY: KUBECF_SUANFA_TEST
+DOCKERFILE: Dockerfile

@@ -1,0 +1,9 @@
+WORKLOAD_TYPE: Deployment
+# Deployment 名和 Deployment 中的容器名。
+NAME: demo-agent
+CONTAINER: demo-agent
+IMAGE_DOMAIN: ifeng.tencentcloudcr.com
+IMAGE: ifeng.tencentcloudcr.com/suanfa/demo-agent
+NS: default
+K8S_CONFIG_KEY: KUBECF_SUANFA
+DOCKERFILE: Dockerfile

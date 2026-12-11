@@ -1,0 +1,29 @@
+services:
+  talkwell:
+    build: .
+    restart: unless-stopped
+    ports:
+      # NAS 的 HTTPS 反向代理连接这个端口。
+      - "127.0.0.1:${TALKWELL_PORT:-8731}:8731"
+    environment:
+      TALKWELL_ORIGIN: "${TALKWELL_ORIGIN:?Set the HTTPS origin in .env}"
+      TALKWELL_USER: "${TALKWELL_USER:-talkwell}"
+      TALKWELL_PASSWORD: "${TALKWELL_PASSWORD:?Set the access password in .env}"
+      TALKWELL_MODEL_CONFIG: /run/talkwell/model.json
+    volumes:
+      # 重建容器时继续使用这个 SQLite 数据卷。
+      - talkwell-data:/data
+      - type: bind
+        source: ./config/model.json
+        target: /run/talkwell/model.json
+        read_only: true
+        bind:
+          create_host_path: false
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8731/healthz', timeout=3).close()"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  talkwell-data:

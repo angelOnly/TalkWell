@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+  <meta name="theme-color" content="#f9f4e7">
+  <title>好好说话 · 情景陪练</title>
+  <link rel="icon" href="/otter.webp">
+  <link rel="stylesheet" href="/base.css">
+  <link rel="stylesheet" href="/layout.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M5 3h14v18H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2m-2 16a2 2 0 0 1 2-2h13m-11-9h7m-7 4h5"/></symbol>
+    <symbol id="leaf" viewBox="0 0 24 24"><path d="M12 21v-9M4 5c5-1 9 1 8 7-5 0-8-2-8-7Zm16-2c-5 0-8 3-8 8 5 0 8-3 8-8Zm-12 18h8"/></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><path d="M20 5a2 2 0 0 1 1 2v9a2 2 0 0 1-2 2h-8l-5 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/><path d="M7 10h10m-10 4h6"/></symbol>
+    <symbol id="send" viewBox="0 0 24 24"><path d="m3 10 17-7-5 17-4-7-8-3Zm8 3 9-10"/></symbol>
+    <symbol id="back" viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  </svg>
+  <div id="talkwell-experience">
+    <div class="tw-shell">
+      <header class="tw-header">
+        <button class="tw-brand" type="button" data-action="today"><span class="tw-brand-mark tw-otter" aria-hidden="true"></span>好好说话</button>
+        <button class="tw-edition tw-sync" id="sync-state" type="button" data-action="sync" hidden></button>
+      </header>
+      <main class="tw-main" id="panel"><p>正在打开练习…</p></main>
+      <p class="tw-status" role="status" id="status" hidden></p>
+      <nav class="tw-dock" aria-label="主导航">
+        <button type="button" data-action="today" data-nav="today"><svg class="ico"><use href="#home"/></svg>今日</button>
+        <button type="button" data-action="records" data-nav="records"><svg class="ico"><use href="#book"/></svg>记录</button>
+        <button type="button" data-action="growth" data-nav="growth"><svg class="ico"><use href="#leaf"/></svg>成长</button>
+      </nav>
+    </div>
+  </div>
+</body>
+</html>

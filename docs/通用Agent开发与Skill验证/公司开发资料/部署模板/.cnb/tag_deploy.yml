@@ -1,0 +1,17 @@
+environments:
+  - name: demo-agent
+    description: demo-agent
+    require:
+      - approver:
+          roles:
+            - master
+            - owner
+        title: 发布审批
+  - name: demo-agent-test
+    description: demo-agent-test
+    require:
+      - approver:
+          roles:
+            - master
+            - owner
+        title: 发布审批
